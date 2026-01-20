@@ -1,0 +1,11 @@
+/Users/thiago/Desktop/Reservas-Challengue/backend/src/Domain/bin/Debug/net9.0/Domain.deps.json
+/Users/thiago/Desktop/Reservas-Challengue/backend/src/Domain/bin/Debug/net9.0/Domain.dll
+/Users/thiago/Desktop/Reservas-Challengue/backend/src/Domain/bin/Debug/net9.0/Domain.pdb
+/Users/thiago/Desktop/Reservas-Challengue/backend/src/Domain/obj/Debug/net9.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/thiago/Desktop/Reservas-Challengue/backend/src/Domain/obj/Debug/net9.0/Domain.AssemblyInfoInputs.cache
+/Users/thiago/Desktop/Reservas-Challengue/backend/src/Domain/obj/Debug/net9.0/Domain.AssemblyInfo.cs
+/Users/thiago/Desktop/Reservas-Challengue/backend/src/Domain/obj/Debug/net9.0/Domain.csproj.CoreCompileInputs.cache
+/Users/thiago/Desktop/Reservas-Challengue/backend/src/Domain/obj/Debug/net9.0/Domain.dll
+/Users/thiago/Desktop/Reservas-Challengue/backend/src/Domain/obj/Debug/net9.0/refint/Domain.dll
+/Users/thiago/Desktop/Reservas-Challengue/backend/src/Domain/obj/Debug/net9.0/Domain.pdb
+/Users/thiago/Desktop/Reservas-Challengue/backend/src/Domain/obj/Debug/net9.0/ref/Domain.dll
